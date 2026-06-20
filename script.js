@@ -1,11 +1,4 @@
-/*
-   COMPRESSION — TM-620
-   https://templatemo.com/tm-620-compression
-   Design: TemplateMo
-   
-   Scroll reveal with IntersectionObserver
-   + 3-second setTimeout fallback for iframe preview contexts
-*/
+
 
 (function () {
     'use strict';
